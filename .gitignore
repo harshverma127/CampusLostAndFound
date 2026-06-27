@@ -1,0 +1,27 @@
+# VS Code
+.vscode/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Java
+backend/target/
+*.class
+
+# Logs
+*.log
+vite.log
+vite-error.log
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
